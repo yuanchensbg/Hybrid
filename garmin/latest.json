@@ -1,5 +1,5 @@
 {
-  "geholt": "2026-12-26T11:28:44Z",
+  "geholt": "2026-12-26T17:26:00Z",
   "quelle": "https://personal.connectapi.garmin.com/activitylist-service/activities/search/activities",
   "id": 24956739536,
   "name": "Laufbandtraining",
@@ -157,11 +157,11 @@
     "packWeightCalories": 0,
     "pr": false,
     "decoDive": false,
-    "elevationCorrected": false,
-    "autoCalcCalories": false,
-    "favorite": false,
     "manualActivity": false,
-    "parent": false
+    "parent": false,
+    "autoCalcCalories": false,
+    "elevationCorrected": false,
+    "favorite": false
   },
   "detail": {
     "activityId": 24956739536,
